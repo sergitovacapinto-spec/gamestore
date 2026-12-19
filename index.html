@@ -1,0 +1,489 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameStore | Tienda de Videojuegos</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- BARRA DE NAVEGACION -->
+<nav class="navbar navbar-expand-lg navbar-dark"
+     style="background-color: #171727;">
+
+    <div class="container">
+
+        <!-- LOGO -->
+        <a class="navbar-brand fw-bold"
+           href="#inicio"
+           style="color: #3f03e6;">
+            🎮 GameStore
+        </a>
+
+        <!-- BOTON HAMBURGUESA -->
+        <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- MENU PRINCIPAL -->
+        <div class="collapse navbar-collapse" id="menu">
+
+            <ul class="navbar-nav ms-auto">
+
+                <!-- GENEROS -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle"
+                       href="#"
+                       data-bs-toggle="dropdown">
+                        Generos
+                    </a>
+
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#juegos">Acción</a></li>
+                        <li><a class="dropdown-item" href="#juegos">Aventura</a></li>
+                        <li><a class="dropdown-item" href="#juegos">Deportes</a></li>
+                        <li><a class="dropdown-item" href="#juegos">Carreras</a></li>
+                        <li><a class="dropdown-item" href="#juegos">Terror</a></li>
+                    </ul>
+                </li>
+
+                <!-- PLATAFORMAS -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle"
+                       href="#"
+                       data-bs-toggle="dropdown">
+                        Plataformas
+                    </a>
+
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#juegos">PlayStation 5</a></li>
+                        <li><a class="dropdown-item" href="#juegos">Xbox Series X</a></li>
+                        <li><a class="dropdown-item" href="#juegos">PC</a></li>
+                        <li><a class="dropdown-item" href="#juegos">Nintendo Switch</a></li>
+                        <li><a class="dropdown-item" href="#juegos">PlayStation 4</a></li>
+                    </ul>
+                </li>
+
+                <!-- NOSOTROS -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle"
+                       href="#"
+                       data-bs-toggle="dropdown">
+                        Nosotros
+                    </a>
+
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#contacto">Quiénes somos</a></li>
+                        <li><a class="dropdown-item" href="#contacto">Nuestra tienda</a></li>
+                        <li><a class="dropdown-item" href="#contacto">Misión</a></li>
+                        <li><a class="dropdown-item" href="#contacto">Visión</a></li>
+                        <li><a class="dropdown-item" href="#contacto">Contacto</a></li>
+                    </ul>
+                </li>
+
+            </ul>
+
+        </div>
+    </div>
+</nav>
+
+
+
+    <!-- CARRUSEL DE VIDEOJUEGOS -->
+    <section id="inicio">
+
+        <div id="carruselJuegos" class="carousel slide"
+            data-bs-ride="carousel">
+
+            <div class="carousel-indicators">
+
+                <button type="button" data-bs-target="#carruselJuegos"
+                    data-bs-slide-to="0" class="active"></button>
+
+                <button type="button" data-bs-target="#carruselJuegos"
+                    data-bs-slide-to="1"></button>
+
+                <button type="button" data-bs-target="#carruselJuegos"
+                    data-bs-slide-to="2"></button>
+
+                <button type="button" data-bs-target="#carruselJuegos"
+                    data-bs-slide-to="3"></button>
+
+                <button type="button" data-bs-target="#carruselJuegos"
+                    data-bs-slide-to="4"></button>
+
+            </div>
+
+            <div class="carousel-inner">
+
+                <div class="carousel-item active">
+                    <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=1400"
+                        class="d-block w-100" alt="Gaming">
+                    <div class="carousel-caption">
+                        <h2>Bienvenido a GameStore</h2>
+                        <p>Los mejores videojuegos en un solo lugar.</p>
+                        <a href="#juegos" class="btn btn-buy">Ver videojuegos</a>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?w=1400"
+                        class="d-block w-100" alt="Videojuegos">
+                    <div class="carousel-caption">
+                        <h2>Vive nuevas aventuras</h2>
+                        <p>Encuentra tu próximo videojuego favorito.</p>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <img src="https://images.unsplash.com/photo-1535223289827-42f1e9919769?w=1400"
+                        class="d-block w-100" alt="Mundo gamer">
+                    <div class="carousel-caption">
+                        <h2>Experiencias increíbles</h2>
+                        <p>Disfruta del mundo de los videojuegos.</p>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?w=1400"
+                        class="d-block w-100" alt="Consolas">
+                    <div class="carousel-caption">
+                        <h2>Tu pasión comienza aquí</h2>
+                        <p>Explora nuestra colección gamer.</p>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?w=1400"
+                        class="d-block w-100" alt="Gaming setup">
+                    <div class="carousel-caption">
+                        <h2>GameStore te espera</h2>
+                        <p>El entretenimiento está a un clic.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <button class="carousel-control-prev" type="button"
+                data-bs-target="#carruselJuegos" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+
+            <button class="carousel-control-next" type="button"
+                data-bs-target="#carruselJuegos" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+
+        </div>
+    </section>
+
+
+   
+<!-- CATALOGO DE VIDEOJUEGOS -->
+<section class="container my-5" id="juegos">
+
+    <h2 class="text-center section-title">
+        🎮 Videojuegos destacados
+    </h2>
+
+    <div class="row g-4">
+
+        <!-- JUEGO 1: MINECRAFT -->
+        <div class="col-12 col-md-6 col-lg-4" id="aventura">
+            <div class="card game-card h-100">
+                <img src="img/Minecraft.jpg"
+                 class="card-img-top" alt="Minecraft">
+
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Minecraft</h5>
+                    <p class="card-text">
+                        Explora, construye y crea tu propio mundo
+                        utilizando tu imaginación.
+                    </p>
+
+                    <div class="mt-auto">
+                        <span class="badge bg-primary">Aventura</span>
+                        <span class="badge bg-secondary">PC / Xbox</span>
+                        <p class="price mt-3">Bs. 180</p>
+
+                        <button class="btn btn-buy w-100"
+                            onclick="comprar('Minecraft')">
+                            Comprar
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- JUEGO 2: EA SPORTS FC 26 -->
+        <div class="col-12 col-md-6 col-lg-4" id="deportes">
+            <div class="card game-card h-100">
+                <img src="img/FCEASPORTS.jpg"
+                  class="card-img-top" alt="EA SPORTS FC 26">
+
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">EA SPORTS FC 26</h5>
+                    <p class="card-text">
+                        Disfruta del fútbol virtual y compite
+                        con tus equipos favoritos.
+                    </p>
+
+                    <div class="mt-auto">
+                        <span class="badge bg-success">Deportes</span>
+                        <span class="badge bg-secondary">PC / PS5 / Xbox</span>
+                        <p class="price mt-3">Bs. 350</p>
+
+                        <button class="btn btn-buy w-100"
+                            onclick="comprar('EA SPORTS FC 26')">
+                            Comprar
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- JUEGO 3: GTA V -->
+        <div class="col-12 col-md-6 col-lg-4" id="accion">
+            <div class="card game-card h-100">
+                <img src="img/gta%20V.jpg"
+                  class="card-img-top" alt="Grand Theft Auto V">
+
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Grand Theft Auto V</h5>
+                    <p class="card-text">
+                        Descubre una ciudad llena de aventuras
+                        y un enorme mundo abierto.
+                    </p>
+
+                    <div class="mt-auto">
+                        <span class="badge bg-danger">Acción</span>
+                        <span class="badge bg-secondary">PC / PS5 / Xbox</span>
+                        <p class="price mt-3">Bs. 220</p>
+
+                        <button class="btn btn-buy w-100"
+                            onclick="comprar('Grand Theft Auto V')">
+                            Comprar
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- JUEGO 4: FORZA HORIZON 5 -->
+        <div class="col-12 col-md-6 col-lg-4" id="carreras">
+            <div class="card game-card h-100">
+                <img src="img/Forza%20Horizon.jpg"
+                 class="card-img-top" alt="Forza Horizon 5">
+
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Forza Horizon 5</h5>
+                    <p class="card-text">
+                        Participa en emocionantes carreras
+                        y descubre increíbles paisajes.
+                    </p>
+
+                    <div class="mt-auto">
+                        <span class="badge bg-warning text-dark">Carreras</span>
+                        <span class="badge bg-secondary">PC / Xbox</span>
+                        <p class="price mt-3">Bs. 280</p>
+
+                        <button class="btn btn-buy w-100"
+                            onclick="comprar('Forza Horizon 5')">
+                            Comprar
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- JUEGO 5: GOD OF WAR -->
+        <div class="col-12 col-md-6 col-lg-4" id="god-of-war">
+            <div class="card game-card h-100">
+                <img src="img/God%20of%20war.jpg"
+                  class="card-img-top" alt="God of War Ragnarök">
+
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">God of War Ragnarök</h5>
+                    <p class="card-text">
+                        Acompaña a Kratos y Atreus en una
+                        aventura por la mitología nórdica.
+                    </p>
+
+                    <div class="mt-auto">
+                        <span class="badge bg-primary">Aventura</span>
+                        <span class="badge bg-secondary">PC / PS5</span>
+                        <p class="price mt-3">Bs. 300</p>
+
+                        <button class="btn btn-buy w-100"
+                            onclick="comprar('God of War Ragnarok')">
+                            Comprar
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- JUEGO 6: RESIDENT EVIL 4 -->
+        <div class="col-12 col-md-6 col-lg-4" id="terror">
+            <div class="card game-card h-100">
+                <img src="img/Resident%20Evil%204.jpg"
+                 class="card-img-top" alt="Resident Evil 4">
+
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Resident Evil 4</h5>
+                    <p class="card-text">
+                        Una experiencia de supervivencia
+                        llena de misterio y suspenso.
+                    </p>
+
+                    <div class="mt-auto">
+                        <span class="badge bg-danger">Terror</span>
+                        <span class="badge bg-secondary">PC / PS5 / Xbox</span>
+                        <p class="price mt-3">Bs. 250</p>
+
+                        <button class="btn btn-buy w-100"
+                            onclick="comprar('Resident Evil 4')">
+                            Comprar
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- JUEGO 7: HOLLOW KNIGHT SILKSONG -->
+        <div class="col-12 col-md-6 col-lg-4" id="indie">
+            <div class="card game-card h-100">
+                <img src="img/Hollow Knighy.jpg"
+                 class="card-img-top" alt="Hollow Knight Silksong">
+
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Hollow Knight: Silksong</h5>
+                    <p class="card-text">
+                        Explora un reino misterioso con Hornet
+                        en esta aventura independiente.
+                    </p>
+
+                    <div class="mt-auto">
+                        <span class="badge bg-info text-dark">Indie / Aventura</span>
+                        <span class="badge bg-secondary">PC / Switch</span>
+                        <p class="price mt-3">Bs. 120</p>
+
+                        <button class="btn btn-buy w-100"
+                            onclick="comprar('Hollow Knight Silksong')">
+                            Comprar
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- JUEGO 8: CALL OF DUTY MODERN WARFARE 4 -->
+        <div class="col-12 col-md-6 col-lg-4" id="shooter">
+            <div class="card game-card h-100">
+                <img src="img/COD%20MW4.jpg"
+                  class="card-img-top" alt="Call of Duty">
+
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Call of Duty: Modern Warfare 4</h5>
+                    <p class="card-text">
+                        Una nueva entrega de la conocida
+                        saga Call of Duty.
+                    </p>
+
+                    <div class="mt-auto">
+                        <span class="badge bg-danger">Acción</span>
+                        <span class="badge bg-secondary">PC / PS5 / Xbox</span>
+                        <p class="price mt-3">Bs. 450</p>
+
+                        <button class="btn btn-buy w-100"
+                            onclick="comprar('Call of Duty Modern Warfare 4')">
+                            Comprar
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- JUEGO 9: PHASMOPHOBIA -->
+        <div class="col-12 col-md-6 col-lg-4" id="terror2">
+            <div class="card game-card h-100">
+                <img src="img/Phasmophobia.jpg"
+                   class="card-img-top" alt="Phasmophobia">
+
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Phasmophobia</h5>
+                    <p class="card-text">
+                        Investiga fenómenos paranormales
+                        en una experiencia cooperativa.
+                    </p>
+
+                    <div class="mt-auto">
+                        <span class="badge bg-danger">Terror</span>
+                        <span class="badge bg-secondary">PC / PS5 / Xbox</span>
+                        <p class="price mt-3">Bs. 160</p>
+
+                        <button class="btn btn-buy w-100"
+                            onclick="comprar('Phasmophobia')">
+                            Comprar
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+
+    <!-- FOOTER -->
+    <footer id="contacto">
+
+        <div class="container">
+
+            <h3 class="text-info">🎮 GameStore</h3>
+
+            <p>
+                Tu tienda de videojuegos favorita.
+                Encuentra diversión, aventura y entretenimiento.
+            </p>
+
+            <p>Correo: contacto@gamestore.com</p>
+
+            <p>Teléfono: +591 70000000</p>
+
+            <hr class="border-secondary">
+
+            <p class="mb-0">
+                © 2026 GameStore - Todos los derechos reservados.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- FUNCION DE COMPRA -->
+    <script>
+        function comprar(juego) {
+            alert("Has seleccionado: " + juego +
+                  "\nGracias por visitar GameStore.");
+        }
+    </script>
+
+    <!-- JAVASCRIPT DE BOOTSTRAP -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+</body>
+</html>

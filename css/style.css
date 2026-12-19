@@ -1,0 +1,136 @@
+
+/* ESTILOS GENERALES */
+body {
+    background-color: #10121c;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* BARRA DE NAVEGACION */
+.navbar {
+    background-color: #171727;
+}
+
+.navbar-brand {
+    color: #a78bfa !important;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.nav-link {
+    color: white !important;
+}
+
+.nav-link:hover {
+    color: #a78bfa !important;
+}
+
+.dropdown-menu {
+    background-color: #25243a;
+}
+
+.dropdown-item {
+    color: white;
+}
+
+.dropdown-item:hover {
+    background-color: #a78bfa;
+    color: white;
+}
+
+/* CARRUSEL */
+.carousel-item img {
+    height: 450px;
+    object-fit: cover;
+    filter: brightness(65%);
+}
+
+.carousel-caption {
+    bottom: 100px;
+}
+
+.carousel-caption h2 {
+    font-size: 42px;
+    font-weight: bold;
+}
+
+/* TITULOS */
+.section-title {
+    color: #a78bfa;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+/* TARJETAS */
+.game-card {
+    background-color: #1c2032;
+    color: white;
+    border: 1px solid #30364d;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+    height: 100%;
+}
+
+.game-card:hover {
+    transform: translateY(-7px);
+    border-color: #a78bfa;
+}
+
+.game-card img {
+    height: 210px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.game-card .card-body {
+    min-height: 245px;
+}
+
+.price {
+    color: #a78bfa;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+/* BOTONES */
+.btn-buy {
+    background-color: #8b5cf6;
+    color: white;
+    font-weight: bold;
+    border: none;
+}
+
+.btn-buy:hover {
+    background-color: #6d28d9;
+    color: white;
+}
+
+/* FOOTER */
+footer {
+    background-color: #171727;
+    padding: 35px 0;
+    margin-top: 60px;
+    text-align: center;
+}
+
+footer p {
+    color: #b9bdca;
+}
+
+/* DISEÑO RESPONSIVE */
+@media (max-width: 768px) {
+
+    .carousel-item img {
+        height: 300px;
+    }
+
+    .carousel-caption {
+        bottom: 35px;
+    }
+
+    .carousel-caption h2 {
+        font-size: 25px;
+    }
+
+}
